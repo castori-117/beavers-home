@@ -5,7 +5,6 @@ import { Image } from 'astro:assets';
 import Base from '../layouts/Base.astro';
 import CopyButton from '../components/CopyButton.astro';
 import Label from '../components/Label.astro';
-import Mark from '../components/Mark.astro';
 import NextChapter from '../components/NextChapter.astro';
 import { site } from '../data/site';
 import { images } from '../lib/images';
@@ -58,8 +57,14 @@ const check = 'M3.5 9.5l3.5 3.5 7.5-8';
             </div>
           </form>
           <div class="thanks-box" role="status" hidden>
-            <Mark class="thanks-mk" width={30} height={37} />
-            <p class="thanks">{f.thx1} <b data-who>{f.you}</b><b>.</b> {f.thx2}</p>
+            <svg class="mk thanks-mk" width="30" height="37" viewBox="0 0 18 22" aria-hidden="true">
+              <rect class="mk-ai" x="6" y="0" width="6" height="6"></rect>
+              <path class="mk-t" d="M0 8h8v11a3 3 0 0 1-3 3H3a3 3 0 0 1-3-3z"></path>
+              <path class="mk-t" d="M10 8h8v11a3 3 0 0 1-3 3h-2a3 3 0 0 1-3-3z"></path>
+              <path class="mk-line" d="M0 8h8v11a3 3 0 0 1-3 3H3a3 3 0 0 1-3-3z"></path>
+              <path class="mk-line" d="M10 8h8v11a3 3 0 0 1-3 3h-2a3 3 0 0 1-3-3z"></path>
+            </svg>
+            <p class="thanks"><span class="tw">{f.thx1}</span> <span class="tw"><b data-who>{f.you}</b><b>.</b></span> {f.thx2.split(' ').map((word, i, words) => <><span class="tw">{word}</span>{i < words.length - 1 && ' '}</>)}</p>
             <p class="form-note">{f.reply}</p>
           </div>
         </sentence-form>

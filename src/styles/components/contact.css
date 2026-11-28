@@ -145,9 +145,22 @@
 }
 .thanks-mk {
   margin-bottom: 22px;
+  overflow: visible;
 }
-.thanks-mk .mk-t {
-  animation: bite 0.42s ease-in-out 0.3s 2;
+/* the outline the teeth are signed with; sentence-form draws it, then it fades under the filled teeth */
+.thanks-mk .mk-line {
+  fill: none;
+  stroke: var(--signal);
+  stroke-width: 1.2;
+  stroke-linejoin: round;
+  opacity: 0;
+}
+.thanks-mk .mk-ai {
+  transform-box: fill-box;
+  transform-origin: 50% 50%;
+}
+.thanks .tw {
+  display: inline-block;
 }
 /* the email first, big; the form underneath for who prefers it */
 .mailfirst {

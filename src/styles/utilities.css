@@ -198,10 +198,10 @@
   transform-box: fill-box;
   transform-origin: 50% 0;
 }
-:is(.chomp:hover, .fact:hover) .mk-t {
+.chomp:hover .mk-t {
   animation: bite 0.42s ease-in-out;
 }
-:is(.chomp:hover, .fact:hover) .mk-t + .mk-t {
+.chomp:hover .mk-t + .mk-t {
   animation-delay: 0.06s;
 }
 

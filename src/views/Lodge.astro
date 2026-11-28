@@ -65,18 +65,24 @@ const action = site.formEndpoint || site.email.href;
               <line x1="0" y1="540" x2="1600" y2="540"></line>
             </g>
             <g class="fx-beaver">
-              <g>
-                <animateMotion begin="indefinite" dur="3.2s" fill="freeze" rotate="auto" calcMode="spline" keyPoints="0;1" keyTimes="0;1" keySplines=".42 0 .3 1" path="M40 842C120 812 170 784 212 770Q650 730 725 520Q738 498 778 504"></animateMotion>
-                <ellipse cx="-38" cy="2" rx="16" ry="5.5" fill="#2E2219"></ellipse>
-                <ellipse cx="0" cy="0" rx="29" ry="12.5" fill="#7A5638"></ellipse>
-                <ellipse cx="26" cy="-3" rx="11.5" ry="9" fill="#7A5638"></ellipse>
-                <circle cx="21" cy="-11" r="2.6" fill="#5E412B"></circle>
-                <circle cx="36" cy="-4" r="2.3" fill="#1A120D"></circle>
-                <circle cx="29" cy="-7" r="1.5" fill="#0B0806"></circle>
-                <g class="bubbles" fill="none" stroke="#BFE6F5" stroke-width="1.6">
-                  <circle cx="-14" cy="-18" r="3"></circle>
-                  <circle cx="-26" cy="-26" r="2.2"></circle>
-                  <circle cx="-6" cy="-30" r="1.6"></circle>
+              <path class="swim-a" d="M40 842C120 812 170 784 212 770Q518.6 742 647.3 630.7" fill="none" stroke="none"></path>
+              <path class="swim-b" d="M647.3 630.7Q702.5 583 725 520Q738 498 778 504" fill="none" stroke="none"></path>
+              <ellipse class="swim-ripple" cx="726" cy="540" rx="34" ry="6" fill="none" stroke="#E4F4FA" stroke-width="2.4"></ellipse>
+              <g class="swim-move">
+                <g class="swim-bob">
+                  <g class="swim-body">
+                    <ellipse class="swim-tail" cx="-38" cy="2" rx="16" ry="5.5" fill="#2E2219"></ellipse>
+                    <ellipse cx="0" cy="0" rx="29" ry="12.5" fill="#7A5638"></ellipse>
+                    <ellipse cx="26" cy="-3" rx="11.5" ry="9" fill="#7A5638"></ellipse>
+                    <circle cx="21" cy="-11" r="2.6" fill="#5E412B"></circle>
+                    <circle cx="36" cy="-4" r="2.3" fill="#1A120D"></circle>
+                    <circle cx="29" cy="-7" r="1.5" fill="#0B0806"></circle>
+                    <g class="bubbles" fill="none" stroke="#BFE6F5" stroke-width="1.6">
+                      <circle cx="-14" cy="-18" r="3"></circle>
+                      <circle cx="-26" cy="-26" r="2.2"></circle>
+                      <circle cx="-6" cy="-30" r="1.6"></circle>
+                    </g>
+                  </g>
                 </g>
               </g>
             </g>
