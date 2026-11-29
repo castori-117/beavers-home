@@ -323,3 +323,22 @@
     background: rgb(121 227 255 / 0.12);
   }
 }
+
+/* the swimming beaver: moved by lodge-figure (Anime.js) along the two hidden paths */
+.swim-move {
+  transform-box: view-box;
+  transform-origin: 0 0;
+}
+.swim-tail {
+  transform-box: fill-box;
+  transform-origin: 100% 50%;
+}
+.swim-body {
+  transform-box: fill-box;
+  transform-origin: 50% 60%;
+}
+.swim-ripple {
+  opacity: 0;
+  transform-box: fill-box;
+  transform-origin: 50% 50%;
+}

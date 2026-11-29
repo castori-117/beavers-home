@@ -30,7 +30,7 @@
   color: var(--ink);
 }
 
-/* the leak runs until the dam is in view; a moment later a branch closes it */
+/* the leak runs until the dam is in view; a moment later the beavers close it */
 .stream path {
   animation: flow 0.7s linear infinite;
   transition: opacity 0.5s ease;
@@ -65,30 +65,31 @@
     opacity: 0;
   }
 }
-.plug {
+/* the branches, leaves and last drops are moved by dam-close (Anime.js); here only where they turn */
+.dam .stream {
+  transform-box: fill-box;
+  transform-origin: 50% 0;
+}
+.dam .stream path,
+.dam .splash {
+  transition: none;
+}
+.dam .br,
+.dam .leaf {
+  transform-box: fill-box;
+  transform-origin: 50% 50%;
+}
+.dam .leafy {
+  transform-box: fill-box;
+  transform-origin: 15% 100%;
+}
+.dam .plug {
   transform-box: view-box;
   transform-origin: 604px 392px;
-  transform: translate(-330px, -260px) rotate(-26deg);
+}
+.dam-drop {
   opacity: 0;
-  transition:
-    transform 1.05s cubic-bezier(0.2, 0.9, 0.25, 1),
-    opacity 0.35s ease;
-}
-.dam-wrap {
-  --close-after: 1.5s;
-}
-.dam-wrap[data-seen] .plug {
-  transform: none;
-  opacity: 1;
-  transition-delay: var(--close-after);
-}
-.dam-wrap[data-seen] .stream path {
-  opacity: 0;
-  transition-delay: calc(var(--close-after) + 0.75s);
-}
-.dam-wrap[data-seen] .splash {
-  opacity: 0;
-  transition-delay: calc(var(--close-after) + 1s);
+  transform-box: fill-box;
 }
 
 /* the story and the leaks in your store */
@@ -206,23 +207,30 @@
   font-weight: var(--w-black);
   letter-spacing: 0;
 }
+/* each bite takes a round piece out of the end of the line: three holes in a mask, sized by beaver-facts */
 .fact-x {
+  --b1: 0px;
+  --b2: 0px;
+  --b3: 0px;
   display: block;
-  transition:
-    opacity 0.28s ease,
-    transform 0.28s ease;
+  width: fit-content;
+  -webkit-mask:
+    radial-gradient(circle at 100% 40%, transparent var(--b1), #000 calc(var(--b1) + 0.5px)),
+    radial-gradient(circle at calc(100% - 30px) 72%, transparent var(--b2), #000 calc(var(--b2) + 0.5px)),
+    radial-gradient(circle at calc(100% - 56px) 28%, transparent var(--b3), #000 calc(var(--b3) + 0.5px));
+  -webkit-mask-composite: source-in;
+  mask:
+    radial-gradient(circle at 100% 40%, transparent var(--b1), #000 calc(var(--b1) + 0.5px)),
+    radial-gradient(circle at calc(100% - 30px) 72%, transparent var(--b2), #000 calc(var(--b2) + 0.5px)),
+    radial-gradient(circle at calc(100% - 56px) 28%, transparent var(--b3), #000 calc(var(--b3) + 0.5px));
+  mask-composite: intersect;
 }
-.fact--bite .fact-x {
-  opacity: 0;
-  transform: translateY(-10px);
+.fact-x[hidden] {
+  display: none;
 }
-.fact--bite .mk-t {
-  animation: bite 0.3s ease-in-out;
+.fact-w {
+  display: inline-block;
 }
-.fact--bite .mk-t + .mk-t {
-  animation-delay: 0.04s;
-}
-
 @media (max-width: 860px) {
   .story-a,
   .story-b {

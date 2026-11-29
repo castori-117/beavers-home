@@ -36,7 +36,7 @@ const b = t.beavers;
     </div>
   </section>
 
-  <in-view class="dam-wrap" data-threshold="0.35">
+  <dam-close class="dam-wrap" data-threshold="0.35">
     <figure class="dam unveil">
       <Image src={images.dam} widths={[640, 960, 1200]} sizes="calc(100vw - 2 * var(--gut))" alt={b.damAlt} loading="lazy" decoding="async" />
       <svg class="dam-fx" viewBox="0 0 1200 860" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
@@ -50,18 +50,25 @@ const b = t.beavers;
           <ellipse class="ring" cx="612" cy="552" rx="72" ry="14"></ellipse>
           <ellipse class="ring" cx="612" cy="552" rx="72" ry="14"></ellipse>
         </g>
+        <g class="drops" fill="#EEF4F6">
+          <circle class="dam-drop" cx="596" cy="418" r="4.5"></circle>
+          <circle class="dam-drop" cx="611" cy="420" r="3.5"></circle>
+          <circle class="dam-drop" cx="625" cy="417" r="4"></circle>
+        </g>
         <g class="plug" stroke-linecap="round" fill="none">
-          <path d="M528 388L680 404" stroke="#9B7A55" stroke-width="24"></path>
-          <path d="M536 408L672 388" stroke="#C2A27C" stroke-width="17"></path>
-          <path d="M550 372L664 394" stroke="#86664A" stroke-width="14"></path>
-          <path d="M646 380l32-38" stroke="#8C6B4C" stroke-width="6"></path>
-          <ellipse cx="684" cy="336" rx="19" ry="7.5" fill="#6F8A5E" stroke="none" transform="rotate(-38 684 336)"></ellipse>
-          <ellipse cx="664" cy="346" rx="13" ry="5.5" fill="#86A070" stroke="none" transform="rotate(20 664 346)"></ellipse>
+          <path class="br br1" d="M528 388L680 404" stroke="#9B7A55" stroke-width="24"></path>
+          <path class="br br2" d="M536 408L672 388" stroke="#C2A27C" stroke-width="17"></path>
+          <path class="br br3" d="M550 372L664 394" stroke="#86664A" stroke-width="14"></path>
+          <g class="leafy">
+            <path d="M646 380l32-38" stroke="#8C6B4C" stroke-width="6"></path>
+            <g class="leaf"><ellipse cx="684" cy="336" rx="19" ry="7.5" fill="#6F8A5E" stroke="none" transform="rotate(-38 684 336)"></ellipse></g>
+            <g class="leaf"><ellipse cx="664" cy="346" rx="13" ry="5.5" fill="#86A070" stroke="none" transform="rotate(20 664 346)"></ellipse></g>
+          </g>
         </g>
       </svg>
       <button class="again dam-again" type="button" data-replay>{b.again}</button>
     </figure>
-  </in-view>
+  </dam-close>
 
   <section class="sec w" aria-labelledby="st-t">
     <div class="g">
@@ -103,7 +110,11 @@ const b = t.beavers;
         <Mark />
         <p class="fact-t" aria-live="polite">
           <b>{b.facts.k}</b>
-          {b.facts.items.map((fact, index) => <span class="fact-x" hidden={index > 0}>{fact}</span>)}
+          {b.facts.items.map((fact, index) => (
+            <span class="fact-x" hidden={index > 0}>
+              {fact.split(' ').map((word, i, words) => <><span class="fact-w">{word}</span>{i < words.length - 1 && ' '}</>)}
+            </span>
+          ))}
         </p>
         <button class="ghost" type="button" data-next>{b.facts.next}</button>
       </div>
@@ -118,4 +129,5 @@ const b = t.beavers;
 <script>
   import '../elements/in-view';
   import '../elements/beaver-facts';
+  import '../elements/dam-close';
 </script>

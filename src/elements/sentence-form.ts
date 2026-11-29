@@ -1,3 +1,4 @@
+import { createTimeline, stagger, svg, utils } from 'animejs';
 import { sendForm } from '../lib/forms';
 
 /* The form written as a sentence. Validity, the check marks and the ready button are CSS
@@ -90,8 +91,38 @@ export class SentenceForm extends HTMLElement {
     if (who) who.textContent = name || this.dataset.you || '';
     form.hidden = true;
     const thanks = this.querySelector<HTMLElement>('.thanks-box');
-    if (thanks) thanks.hidden = false;
+    if (!thanks) return;
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      thanks.hidden = false;
+      return;
+    }
+    this.sign(thanks);
   };
+
+  /* the thank-you signs itself: the teeth are drawn like a signature and fill in, the agents' square appears,
+     one bite, then the words arrive one by one and the reply line last (Anime.js) */
+  sign(thanks: HTMLElement) {
+    const lines = svg.createDrawable(thanks.querySelectorAll('.mk-line'));
+    const teeth = thanks.querySelectorAll('.mk-t');
+    const square = thanks.querySelectorAll('.mk-ai');
+    const words = thanks.querySelectorAll('.tw');
+    const note = thanks.querySelectorAll('.form-note');
+    utils.set(lines, { draw: '0 0' });
+    utils.set(thanks.querySelectorAll('.mk-line'), { opacity: 1 });
+    utils.set(teeth, { opacity: 0 });
+    utils.set(square, { scale: 0 });
+    utils.set(words, { opacity: 0, translateY: 10 });
+    utils.set(note, { opacity: 0 });
+    thanks.hidden = false;
+    createTimeline()
+      .add(lines, { draw: ['0 0', '0 1'], duration: 650, ease: 'inOutSine', delay: stagger(140) }, 0)
+      .add(teeth, { opacity: [0, 1], duration: 260, ease: 'outQuad', delay: stagger(80) }, 640)
+      .add(thanks.querySelectorAll('.mk-line'), { opacity: 0, duration: 260, ease: 'outQuad' }, 820)
+      .add(square, { scale: [0, 1], duration: 420, ease: 'outBack(1.3)' }, 700)
+      .add(teeth, { scaleY: [{ to: 0.72, duration: 120, ease: 'inQuad' }, { to: 1, duration: 170, ease: 'outQuad' }], delay: stagger(40) }, 1080)
+      .add(words, { opacity: [0, 1], translateY: [10, 0], duration: 420, ease: 'outQuad', delay: stagger(45) }, 1180)
+      .add(note, { opacity: [0, 1], duration: 400, ease: 'outQuad' }, 1180 + words.length * 45 + 250);
+  }
 }
 
 customElements.get('sentence-form') || customElements.define('sentence-form', SentenceForm);
