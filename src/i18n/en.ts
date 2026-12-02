@@ -155,6 +155,12 @@ export const en: Dictionary = {
     opening: 'Opening',
     skipIntro: 'Skip the intro',
     skip: 'Skip',
+    intro: {
+      hello: 'Hello!',
+      question: 'Is your store selling less than you would like?',
+      answer: 'Then you are in the',
+      accent: 'right place.'
+    },
     heroAlt: 'A northern lake at dawn, the forest mirrored in still water',
     title: '<b>There are two of us.</b><br> We work like a whole team.',
     sub: 'Two [[shopify|Shopify]] developers and a team of [[agent|AI agents]] that keeps working through the night. In the morning, one of us checks everything.',

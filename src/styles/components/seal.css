@@ -69,42 +69,38 @@
   }
 }
 
-/* drawing, while the intro runs */
-[data-intro="run"] .seal {
-  --ai: var(--ice);
-  color: var(--moon);
-}
-[data-intro="run"] .s-ai {
+/* drawing, while the night of the intro lifts */
+[data-intro="land"] .s-ai {
   animation:
     s-pop 0.5s var(--e) 0.15s both,
     s-blink 0.44s steps(1) 0.62s 2;
 }
-[data-intro="run"] .s-ring {
+[data-intro="land"] .s-ring {
   animation: s-draw 0.9s cubic-bezier(0.3, 0.6, 0.2, 1) both;
   animation-delay: calc(0.48s + var(--i) * 0.085s);
 }
-[data-intro="run"] .s-c1 {
+[data-intro="land"] .s-c1 {
   animation: s-draw 1.05s var(--e) 0.78s both;
 }
-[data-intro="run"] .s-c2 {
+[data-intro="land"] .s-c2 {
   animation: s-draw 1.05s var(--e) 0.9s both;
 }
-[data-intro="run"] .s-crack {
+[data-intro="land"] .s-crack {
   animation: fade-in 0.7s ease 1.25s both;
 }
-[data-intro="run"] .s-l {
+[data-intro="land"] .s-l {
   animation: s-letter 0.6s var(--e) both;
   animation-delay: var(--d);
 }
-[data-intro="run"] .s-sep {
+[data-intro="land"] .s-sep {
   animation: fade-in 0.5s ease 1.75s both;
 }
-[data-intro="run"] .s-tooth {
+[data-intro="land"] .s-tooth {
   animation:
     s-grow 0.55s cubic-bezier(0.3, 1.45, 0.5, 1) 1.15s both,
     bite 0.42s ease-in-out 2.05s 1;
 }
-[data-intro="run"] .s-tooth + .s-tooth {
+[data-intro="land"] .s-tooth + .s-tooth {
   animation-delay: 1.23s, 2.11s;
 }
 @keyframes s-draw {

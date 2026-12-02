@@ -154,6 +154,12 @@ export const it = {
     opening: 'Apertura',
     skipIntro: 'Salta l’intro',
     skip: 'Salta',
+    intro: {
+      hello: 'Ciao!',
+      question: 'Il tuo negozio vende meno di quello che vorresti?',
+      answer: 'Ecco, sei nel',
+      accent: 'posto giusto.'
+    },
     heroAlt: 'Un lago del nord all’alba, con il bosco che si specchia nell’acqua ferma',
     title: '<b>Siamo in due.</b><br> Lavoriamo come una squadra intera.',
     sub: 'Due sviluppatori [[shopify|Shopify]] e una squadra di [[agent|agenti AI]] che lavora anche di notte. Al mattino, uno di noi controlla tutto.',
