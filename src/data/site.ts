@@ -3,11 +3,9 @@ export const site = {
   legalName: 'The Beavers Company',
   domain: 'thebeavers.company',
   email: { value: 'ciao@thebeavers.company', href: 'mailto:ciao@thebeavers.company' },
-  founders: ['Andrea', 'Lorenzo'],
-  /* where each of us can be found; also the sameAs of each founder in the structured data */
+  /* public profiles, linked in the footer and in agents.md: only people who agreed to appear */
   profiles: [
-    { name: 'Andrea', linkedin: 'https://www.linkedin.com/in/andrea-cazzato-it/' },
-    { name: 'Lorenzo', linkedin: 'https://www.linkedin.com/in/lorenzo-sanseverino-138105385/' }
+    { name: 'Andrea', linkedin: 'https://www.linkedin.com/in/andrea-cazzato-it/' }
   ],
   country: { code: 'IT', it: 'Italia', en: 'Italy' },
   timeZone: 'Europe/Rome',
@@ -18,7 +16,6 @@ export const site = {
   formEndpoint: import.meta.env.PUBLIC_FORM_ENDPOINT || '',
   /* every agent claim on the site, kept in one place so llms.txt and agents.md stay in step with the pages */
   facts: {
-    team: 2,
     targetWeeks: 3,
     agencyMonths: 6,
     platform: 'Shopify'

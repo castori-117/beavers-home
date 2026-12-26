@@ -4,6 +4,7 @@ import '../styles/components/services.css';
 import { Image } from 'astro:assets';
 import Base from '../layouts/Base.astro';
 import Label from '../components/Label.astro';
+import Mark from '../components/Mark.astro';
 import NextChapter from '../components/NextChapter.astro';
 import Care from '../components/Care.astro';
 import { site } from '../data/site';
@@ -50,7 +51,7 @@ const callHref = `${site.email.href}?subject=${encodeURIComponent(s.call.subject
     <div class="who" role="dialog" aria-modal="true" aria-labelledby="who-t">
       <div class="who-in">
         <div class="who-ask">
-          <div class="who-pair" aria-hidden="true"><span>A</span><span>L</span></div>
+          <div class="who-badge" aria-hidden="true"><Mark width={23} height={28} /></div>
           <p class="who-lines">{s.who.lines.map((line) => <span>{line}</span>)}</p>
           <h2 id="who-t" class="d1 who-h"><label for="who-n" set:html={s.who.title} /></h2>
           <input id="who-n" class="who-input" type="text" autocomplete="given-name" maxlength="24" placeholder={s.who.placeholder} enterkeyhint="go" data-who-input>
@@ -61,7 +62,7 @@ const callHref = `${site.email.href}?subject=${encodeURIComponent(s.call.subject
           <p class="who-note">{s.who.note}</p>
         </div>
         <div class="who-greet" aria-live="polite">
-          <div class="who-pair who-pair--wave" aria-hidden="true"><span>A</span><span>L</span></div>
+          <div class="who-badge who-badge--wave" aria-hidden="true"><Mark width={23} height={28} /></div>
           <p class="d1 who-hello" data-who-hello></p>
           <p class="lead who-sub">{s.who.sub}</p>
         </div>

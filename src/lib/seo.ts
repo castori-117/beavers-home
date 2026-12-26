@@ -11,7 +11,6 @@ export function structuredData({ lang, page, base, image }: { lang: Lang; page: 
   const url = absolute(routes[lang][page], base);
   const orgId = absolute('/#organization', base);
   const siteId = absolute('/#website', base);
-  const founders = site.profiles.map(({ name, linkedin }) => ({ '@type': 'Person', name, jobTitle: lang === 'it' ? 'Sviluppatore Shopify' : 'Shopify developer', sameAs: [linkedin], worksFor: { '@id': orgId } }));
 
   const organization = {
     '@type': ['Organization', 'ProfessionalService'],
@@ -25,8 +24,6 @@ export function structuredData({ lang, page, base, image }: { lang: Lang; page: 
     slogan: t.footer.big,
     description: t.meta.home.description,
     foundingDate: site.founded,
-    founder: founders,
-    numberOfEmployees: { '@type': 'QuantitativeValue', value: site.facts.team },
     address: { '@type': 'PostalAddress', addressCountry: site.country.code },
     areaServed: [{ '@type': 'Country', name: site.country[lang] }, { '@type': 'Place', name: lang === 'it' ? 'Europa' : 'Europe' }],
     knowsLanguage: ['it', 'en'],

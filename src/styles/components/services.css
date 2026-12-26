@@ -1020,28 +1020,15 @@
   transform: none;
   transition-delay: 0.35s, 0.35s, 0s;
 }
-/* Andrea and Lorenzo say hello first, one line at a time */
-.who-pair {
-  display: flex;
-  margin: 0 0 22px;
-}
-.who-pair span {
+/* we say hello first, one line at a time */
+.who-badge {
   display: grid;
   place-items: center;
   width: 58px;
   height: 58px;
-  border: 3px solid var(--paper);
+  margin: 0 0 22px;
   border-radius: 50%;
   background: var(--ink);
-  color: var(--paper);
-  font-size: 20px;
-  font-weight: var(--w-strong);
-  letter-spacing: -0.02em;
-}
-.who-pair span + span {
-  margin-left: -14px;
-  background: var(--signal);
-  color: var(--ink);
 }
 .who-lines {
   max-width: 27em;
@@ -1120,10 +1107,10 @@
   line-height: 1.45;
   color: var(--ink-2);
 }
-.who-ask :is(.who-pair, .who-lines span, .who-h, .who-input, .who-b, .who-note) {
+.who-ask :is(.who-badge, .who-lines span, .who-h, .who-input, .who-b, .who-note) {
   animation: sv-line 0.9s var(--e) both;
 }
-.who-ask .who-pair {
+.who-ask .who-badge {
   animation-delay: 0.1s;
 }
 .who-ask .who-lines span:first-child {
@@ -1146,11 +1133,8 @@
   margin: 20px 0 0;
   text-wrap: balance;
 }
-.who--greet .who-pair--wave span {
+.who--greet .who-badge--wave {
   animation: sv-wave 1.3s var(--e) 0.55s both;
-}
-.who--greet .who-pair--wave span + span {
-  animation-delay: 0.7s;
 }
 
 @keyframes sv-cover {
@@ -1246,10 +1230,9 @@
   }
 }
 @media (max-width: 700px) {
-  .who-pair span {
+  .who-badge {
     width: 50px;
     height: 50px;
-    font-size: 18px;
   }
 }
 @media (max-width: 520px) {

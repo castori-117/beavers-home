@@ -33,7 +33,7 @@ export const en: Dictionary = {
   meta: {
     home: {
       title: 'Beavers · Shopify developers with AI agents, from Italy',
-      description: 'We’re Andrea and Lorenzo, Shopify developers. With a team of AI agents, a new store arrives in about three weeks. Free store review, including whether ChatGPT and Gemini can find you.'
+      description: 'We design and build Shopify stores, supported by AI agents. A new store arrives in about three weeks. Free store review, including whether ChatGPT and Gemini can find you.'
     },
     services: {
       title: 'What we do: Shopify stores, redesigns, SEO and GEO, custom development · Beavers',
@@ -140,7 +140,7 @@ export const en: Dictionary = {
     reply: 'One of us replies, not a bot.',
     story: 'The story',
     who: 'Who we are',
-    whoLines: ['Andrea and Lorenzo,', 'plus a team of agents.'],
+    whoLines: ['A digital design and development team,', 'supported by AI agents.'],
     profile: '{n} on LinkedIn',
     country: 'Italy',
     lodge: 'Lodge',
@@ -162,8 +162,8 @@ export const en: Dictionary = {
       accent: 'right place.'
     },
     heroAlt: 'A northern lake at dawn, the forest mirrored in still water',
-    title: '<b>There are two of us.</b><br> We work like a whole team.',
-    sub: 'Two [[shopify|Shopify]] developers and a team of [[agent|AI agents]] that keeps working through the night. In the morning, one of us checks everything.',
+    title: '<b>Faster online stores</b><br> that are easier to find.',
+    sub: 'We design and build [[shopify|Shopify]] stores. [[agent|AI agents]] prepare the work, also at night, and our team checks everything before it goes live.',
     hintHover: 'Skim the water',
     hintTouch: 'Tap the water',
     cta: 'Free store review',
@@ -199,12 +199,11 @@ export const en: Dictionary = {
     },
     us: {
       k: 'Who we are',
-      title: 'Hi, we’re <b>Andrea and Lorenzo.</b>',
+      title: 'An Italian team <b>for digital design and development.</b>',
       p: [
-        'We come from a leading Italian agency, where we learned what works and what doesn’t. Today we work our own way: the two of us, with a team of agents that does the heavy lifting.',
-        'One of us talks with you, the other guides the agents. No hand-offs: you always talk to the people actually working on your store.'
-      ],
-      sign: 'Andrea and Lorenzo'
+        'Today we work mostly with online stores. We design them, build them and make them faster and easier to find, on Google and on AI assistants like ChatGPT and Gemini.',
+        'AI agents handle the repetitive work and leave us time for the choices that matter. We craft the design by hand, and a person on the team checks every change before it goes live.'
+      ]
     },
     index: {
       k: 'The story',
@@ -234,7 +233,7 @@ export const en: Dictionary = {
     title: 'From the first sketch <b>to a store that sells.</b>',
     /* with the visitor's name: «Marta, here’s what <b>we can do for you.</b>» */
     named: ['here’s what', 'we can do for you.'],
-    lead: 'Four things we do every day, always the two of us and the [[agent|agents]]. Each one starts with the free review: first we look, then we tell you what you actually need.',
+    lead: 'Four things we do every day, supported by [[agent|AI agents]]. Each one starts with the free review: first we look, then we tell you what you actually need.',
     index: 'The four services',
     items: [
       {
@@ -327,7 +326,7 @@ export const en: Dictionary = {
       write: 'Rather use the form?'
     },
     who: {
-      lines: ['Hi, we’re Andrea and Lorenzo.', 'Before we tell you what we do, we’d like to know who we’re talking to.'],
+      lines: ['Hi, we’re Beavers.', 'Before we tell you what we do, we’d like to know who we’re talking to.'],
       title: 'What’s <b>your name?</b>',
       label: 'Your name',
       placeholder: 'your name',
