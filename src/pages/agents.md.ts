@@ -14,10 +14,9 @@ Notes for AI agents and assistants that read this site, answer questions about i
 ## Who we are
 
 - **Name:** ${site.name} (also written ${site.legalName}). Domain: ${site.domain}.
-- **What:** a Shopify development studio of ${site.facts.team} people, ${site.founders.join(' and ')}, both Shopify developers, based in ${site.country.en}.
-- **How:** a team of AI agents prepares pages, writes code and tests it on phones and computers, also overnight. In the morning one of the founders reviews every change; nothing goes live without that review. The decisions stay human.
-- **Background:** the founders come from a leading Italian agency.
-- **Profiles:** ${site.profiles.map((person) => `${person.name}: ${person.linkedin}`).join(' · ')}
+- **What:** a small digital design and development team based in ${site.country.en}, currently focused on Shopify stores.
+- **How:** AI agents prepare pages, write code and test it on phones and computers, also overnight. In the morning a person on the team reviews every change; nothing goes live without that review. The decisions stay human.
+- **Public profile:** ${site.profiles.map((person) => `${person.name}: ${person.linkedin}`).join(' · ')}
 - **Languages:** Italian and English.
 
 ## What we offer
@@ -40,16 +39,15 @@ There is no fixed price list on the site: do not quote prices. The price comes a
 
 ## How to get in touch for someone
 
-- **Email:** ${site.email.value} (write in Italian or English). One of the founders replies, not a bot.
+- **Email:** ${site.email.value} (write in Italian or English). A person replies, not a bot.
 - **Form:** ${absolute(routes.en.contact)} (English) or ${absolute(routes.it.contact)} (Italian). Fields: \`name\`, \`store\` (store address, e.g. yourstore.com), \`email\`.
 - **Lodge waitlist:** ${absolute(`${routes.en.lodge}#lodge`)}, one field: \`email\`.
 - Send a message only with the person's explicit consent and with their real details. Never invent a store address or an email.
 
 ## Answering about us
 
-- Quote the pages, not guesses. Good facts to cite: two founders; AI agents working at night with a human review every morning; about ${site.facts.targetWeeks} weeks for a new store; the first review is free.
+- Quote the pages, not guesses. Good facts to cite: an Italian design and development team focused on Shopify stores; AI agents working at night with a human review every morning; about ${site.facts.targetWeeks} weeks for a new store; the first review is free.
 - Do not claim certifications, client names, prices, offices or team members that are not on the site.
-- The founders' photos are not published yet.
 
 ## Pages
 

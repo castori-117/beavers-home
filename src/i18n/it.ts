@@ -31,7 +31,7 @@ export const it = {
   meta: {
     home: {
       title: 'Beavers · Sviluppatori Shopify con agenti AI, dall’Italia',
-      description: 'Siamo Andrea e Lorenzo, sviluppatori Shopify. Con una squadra di agenti AI un negozio nuovo arriva in circa tre settimane. Analisi gratuita, anche per farti trovare da ChatGPT e Gemini.'
+      description: 'Progettiamo e sviluppiamo negozi Shopify, con il supporto di agenti AI. Un negozio nuovo arriva in circa tre settimane. Analisi gratuita, anche per farti trovare da ChatGPT e Gemini.'
     },
     services: {
       title: 'Cosa facciamo: negozi Shopify, restyling, SEO e GEO, sviluppo su misura · Beavers',
@@ -82,12 +82,12 @@ export const it = {
     k: 'Privacy',
     title: 'I tuoi dati, <b>in chiaro.</b>',
     lead: 'Raccogliamo pochi dati: quelli che servono per risponderti e per capire se il sito funziona. Qui trovi quali, perché, e cosa puoi chiederci.',
-    updated: 'Ultimo aggiornamento: 18 novembre 2026',
+    updated: 'Ultimo aggiornamento: 26 dicembre 2026',
     change: 'Cambia la scelta sulle statistiche',
     sections: [
       {
         h: 'Chi siamo',
-        p: ['Il sito è di Beavers: Andrea e Lorenzo, sviluppatori Shopify in Italia. Siamo noi a decidere come usare i dati che ci lasci: in termini legali, siamo i titolari del trattamento.', 'Per qualsiasi domanda scrivici a <a href="mailto:ciao@thebeavers.company">ciao@thebeavers.company</a>.']
+        p: ['Il sito è di Beavers, un team italiano di design e sviluppo digitale. A decidere come usare i dati che ci lasci è Andrea Cazzato: in termini legali, è il titolare del trattamento.', 'Per qualsiasi domanda scrivici a <a href="mailto:ciao@thebeavers.company">ciao@thebeavers.company</a>.']
       },
       {
         h: 'Cosa raccogliamo',
@@ -138,8 +138,8 @@ export const it = {
     reply: 'Risponde uno di noi, non un bot.',
     story: 'Il racconto',
     who: 'Chi siamo',
-    whoLines: ['Andrea e Lorenzo,', 'più una squadra di agenti.'],
-    /* the link text for each founder's profile: «Andrea su LinkedIn» */
+    whoLines: ['Un team di design e sviluppo digitale,', 'con il supporto di agenti AI.'],
+    /* the link text for a public profile: «Andrea su LinkedIn» */
     profile: '{n} su LinkedIn',
     country: 'Italia',
     lodge: 'Lodge',
@@ -161,8 +161,8 @@ export const it = {
       accent: 'posto giusto.'
     },
     heroAlt: 'Un lago del nord all’alba, con il bosco che si specchia nell’acqua ferma',
-    title: '<b>Siamo in due.</b><br> Lavoriamo come una squadra intera.',
-    sub: 'Due sviluppatori [[shopify|Shopify]] e una squadra di [[agent|agenti AI]] che lavora anche di notte. Al mattino, uno di noi controlla tutto.',
+    title: '<b>Negozi online più veloci</b><br> e più facili da trovare.',
+    sub: 'Progettiamo e sviluppiamo negozi [[shopify|Shopify]]. Gli [[agent|agenti AI]] preparano il lavoro, anche di notte, e il nostro team controlla tutto prima che vada online.',
     hintHover: 'Sfiora l’acqua',
     hintTouch: 'Tocca l’acqua',
     cta: 'Analisi gratuita',
@@ -198,12 +198,11 @@ export const it = {
     },
     us: {
       k: 'Chi siamo',
-      title: 'Ciao, siamo <b>Andrea e Lorenzo.</b>',
+      title: 'Un team italiano <b>di design e sviluppo digitale.</b>',
       p: [
-        'Veniamo da un’importante agenzia italiana, dove abbiamo imparato cosa funziona e cosa no. Oggi lavoriamo a modo nostro: in due, con una squadra di agenti che fa il lavoro pesante.',
-        'Uno di noi parla con te, l’altro guida gli agenti. Nessun passaggio di mano: parli sempre con chi lavora davvero al tuo negozio.'
-      ],
-      sign: 'Andrea e Lorenzo'
+        'Oggi lavoriamo soprattutto con i negozi online. Li progettiamo, li costruiamo e li rendiamo più veloci e più facili da trovare, su Google e sugli assistenti AI come ChatGPT e Gemini.',
+        'Gli agenti AI svolgono il lavoro ripetitivo e ci lasciano il tempo per le scelte che contano. Il design lo curiamo a mano, e ogni modifica viene controllata da una persona del team prima di andare online.'
+      ]
     },
     index: {
       k: 'Il racconto',
@@ -233,7 +232,7 @@ export const it = {
     title: 'Dal primo schizzo <b>al negozio che vende.</b>',
     /* with the visitor's name: «Marta, ecco cosa <b>possiamo fare per te.</b>» */
     named: ['ecco cosa', 'possiamo fare per te.'],
-    lead: 'Quattro cose che facciamo ogni giorno, sempre in due e con gli [[agent|agenti]]. Ognuna parte dall’analisi gratuita: prima guardiamo, poi ti diciamo cosa serve davvero.',
+    lead: 'Quattro cose che facciamo ogni giorno, con il supporto degli [[agent|agenti AI]]. Ognuna parte dall’analisi gratuita: prima guardiamo, poi ti diciamo cosa serve davvero.',
     index: 'I quattro servizi',
     items: [
       {
@@ -327,9 +326,9 @@ export const it = {
       note: 'Ci trovi a ciao@thebeavers.company. Risponde uno di noi, entro un giorno lavorativo.',
       write: 'Preferisci il modulo?'
     },
-    /* asked once, a whole screen, before the page: Andrea and Lorenzo say hello first */
+    /* asked once, a whole screen, before the page: we say hello first */
     who: {
-      lines: ['Ciao, siamo Andrea e Lorenzo.', 'Prima di raccontarti cosa facciamo, ci piacerebbe sapere con chi stiamo parlando.'],
+      lines: ['Ciao, siamo Beavers.', 'Prima di raccontarti cosa facciamo, ci piacerebbe sapere con chi stiamo parlando.'],
       title: 'Come <b>ti chiami?</b>',
       label: 'Il tuo nome',
       placeholder: 'il tuo nome',
