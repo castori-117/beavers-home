@@ -83,12 +83,12 @@ export const en: Dictionary = {
     k: 'Privacy',
     title: 'Your data, <b>in plain words.</b>',
     lead: 'We collect very little: what we need to reply to you and to see whether the site works. Here is what, why, and what you can ask us.',
-    updated: 'Last updated: 26 December 2026',
+    updated: 'Last updated: 18 November 2026',
     change: 'Change your analytics choice',
     sections: [
       {
         h: 'Who we are',
-        p: ['This site belongs to Beavers, an Italian digital design and development team. Andrea Cazzato decides how the data you leave us is used: in legal terms, Andrea is the data controller.', 'For any question, write to <a href="mailto:ciao@thebeavers.company">ciao@thebeavers.company</a>.']
+        p: ['This site belongs to Beavers: Andrea and Lorenzo, Shopify developers in Italy. We decide how the data you leave us is used: in legal terms, we are the data controllers.', 'For any question, write to <a href="mailto:ciao@thebeavers.company">ciao@thebeavers.company</a>.']
       },
       {
         h: 'What we collect',

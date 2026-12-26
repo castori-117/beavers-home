@@ -82,12 +82,12 @@ export const it = {
     k: 'Privacy',
     title: 'I tuoi dati, <b>in chiaro.</b>',
     lead: 'Raccogliamo pochi dati: quelli che servono per risponderti e per capire se il sito funziona. Qui trovi quali, perché, e cosa puoi chiederci.',
-    updated: 'Ultimo aggiornamento: 26 dicembre 2026',
+    updated: 'Ultimo aggiornamento: 18 novembre 2026',
     change: 'Cambia la scelta sulle statistiche',
     sections: [
       {
         h: 'Chi siamo',
-        p: ['Il sito è di Beavers, un team italiano di design e sviluppo digitale. A decidere come usare i dati che ci lasci è Andrea Cazzato: in termini legali, è il titolare del trattamento.', 'Per qualsiasi domanda scrivici a <a href="mailto:ciao@thebeavers.company">ciao@thebeavers.company</a>.']
+        p: ['Il sito è di Beavers: Andrea e Lorenzo, sviluppatori Shopify in Italia. Siamo noi a decidere come usare i dati che ci lasci: in termini legali, siamo i titolari del trattamento.', 'Per qualsiasi domanda scrivici a <a href="mailto:ciao@thebeavers.company">ciao@thebeavers.company</a>.']
       },
       {
         h: 'Cosa raccogliamo',
