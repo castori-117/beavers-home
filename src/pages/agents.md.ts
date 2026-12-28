@@ -16,6 +16,7 @@ Notes for AI agents and assistants that read this site, answer questions about i
 - **Name:** ${site.name} (also written ${site.legalName}). Domain: ${site.domain}.
 - **What:** a small digital design and development team based in ${site.country.en}, currently focused on Shopify stores.
 - **How:** AI agents prepare pages, write code and test it on phones and computers, also overnight. In the morning a person on the team reviews every change; nothing goes live without that review. The decisions stay human.
+- **Company page:** ${site.linkedin}
 - **Public profile:** ${site.profiles.map((person) => `${person.name}: ${person.linkedin}`).join(' · ')}
 - **Languages:** Italian and English.
 
