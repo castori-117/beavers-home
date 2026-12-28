@@ -1,0 +1,176 @@
+---
+/* Prototype of the new home, Italian only: "Prima la matita". Not linked, not in the sitemap, noindex. */
+import '../styles/tokens.css';
+import '../styles/matita.css';
+import Castoro from '../components/Castoro.astro';
+import Mark from '../components/Mark.astro';
+import { site } from '../data/site';
+import { chapterKeys, copy, pageKeys, privacyRoutes, routes } from '../i18n';
+import { STOPS, GROUND, WORLD } from '../lib/matita';
+
+const t = copy.it;
+const r = routes.it;
+const b = STOPS[2].x;
+const verbs = [
+  { h: 'Progettiamo', p: 'Disegniamo ogni schermata e la rifacciamo finché funziona, quando cambiarla costa ancora poco.' },
+  { h: 'Automatizziamo', p: 'Ordini, magazzino, email: il lavoro che si ripete gira da solo, anche di notte. Al mattino lo controlla una persona.' },
+  { h: 'Costruiamo', p: 'Il disegno diventa un negozio o uno strumento vero, uguale a com’era sul foglio. Veloce, e facile da trovare.' }
+];
+const parts = [
+  { k: 'negozio', n: 'Negozi online', p: 'Su Shopify, dal primo schizzo al primo ordine. Uno nuovo arriva in circa tre settimane.' },
+  { k: 'chiave', n: 'Strumenti su misura', p: 'Quando l’app giusta non esiste, la disegniamo intorno a come lavori.' },
+  { k: 'ruota', n: 'Automazioni', p: 'Magazzino, spedizioni ed email che si parlano, senza copia e incolla.' },
+  { k: 'rullo', n: 'Restyling', p: 'Il negozio che hai già, rifatto pezzo per pezzo senza fermare le vendite.' },
+  { k: 'lente', n: 'Farsi trovare', p: 'Su Google e dagli assistenti AI come ChatGPT e Gemini.' },
+  { k: 'vite', n: 'Modifiche di tutti i giorni', p: 'Ci scrivi due righe la sera, la mattina è fatto e controllato.' }
+];
+---
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Beavers, prova della nuova home</title>
+  <meta name="description" content="Progettiamo, automatizziamo e costruiamo strumenti digitali e negozi online per le aziende.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#79e3ff">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/anybody-black.v1.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/schibsted-grotesk.v1.woff2" as="font" type="font/woff2" crossorigin>
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="sedia" viewBox="0 0 100 130"><path d="M22 4c18-6 38-6 56 0l-5 58H27z"></path><path d="M16 66h68l4 14H12z"></path><path d="M20 80h9l-7 48h-8zM80 80h-9l7 48h8zM40 80h7v36h-7zM55 80h7v36h-7z"></path></symbol>
+    <symbol id="p-negozio" viewBox="0 0 100 100"><path d="M10 12h80l8 26a13 13 0 0 1-26 0 11 11 0 0 1-22 0 11 11 0 0 1-22 0 13 13 0 0 1-26 0z"></path><path d="M10 56h80v40H10z"></path><path class="inc" d="M30 12l-5 26M50 12v26M70 12l5 26M22 66h26v18H22zM60 96V66h18v30"></path></symbol>
+    <symbol id="p-chiave" viewBox="0 0 100 100"><path d="M62 4a30 30 0 0 0-26 40L5 75a14 14 0 0 0 20 20l31-31a30 30 0 0 0 38-38L78 42 60 40l-2-18z"></path><path class="inc" d="M44 52L20 76"></path><circle class="buco" cx="16" cy="84" r="5"></circle></symbol>
+    <symbol id="p-ruota" viewBox="0 0 100 100"><path d="M41 3h18l3 13 9 4 12-7 12 13-7 11 4 10 6 2v14l-7 4-3 9 7 11-12 13-12-7-9 4-3 13H41l-3-13-9-4-12 7L5 87l7-11-4-9-6-4V49l6-2 4-10L5 26l12-13 12 7 9-4z"></path><circle class="buco" cx="50" cy="56" r="15" transform="translate(0 -4)"></circle><path class="inc" d="M50 28v6M50 70v6M26 52h6M68 52h6"></path></symbol>
+    <symbol id="p-rullo" viewBox="0 0 100 100"><path d="M8 6h72a6 6 0 0 1 6 6v22a6 6 0 0 1-6 6H8a6 6 0 0 1-6-6V12a6 6 0 0 1 6-6z"></path><path d="M86 16h12v36H54v12h-9V43h44V25h-3z"></path><path d="M41 62h17l3 32a5 5 0 0 1-5 4H43a5 5 0 0 1-5-4z"></path><path class="inc" d="M14 16h50M14 26h30M50 72v16"></path></symbol>
+    <symbol id="p-lente" viewBox="0 0 100 100"><path d="M40 2a38 38 0 1 0 21 70l24 25a9 9 0 0 0 13-13L73 60A38 38 0 0 0 40 2z"></path><circle class="buco" cx="40" cy="40" r="24"></circle><path class="inc" d="M26 38a15 15 0 0 1 13-12M76 74l12 12"></path></symbol>
+    <symbol id="p-vite" viewBox="0 0 100 100"><path d="M18 24C18 8 82 8 82 24v10H18z"></path><path d="M36 34h28v44L50 98 36 78z"></path><path class="inc" d="M38 21h24M34 46l32-7M34 57l32-7M34 68l32-7M36 79l28-7"></path></symbol>
+  </svg>
+
+  <header class="su">
+    <a class="marchio" href={r.home} aria-label="Beavers, home"><Mark width={24} height={29} /><span>beavers</span></a>
+    <nav aria-label="Pagine">{chapterKeys.map((k) => <a href={r[k]}>{t.pages[k]}</a>)}</nav>
+    <a class="tasto" href={r.contact}>Scrivici</a>
+  </header>
+
+  <main>
+    <section class="bosco">
+      <h1 class="nascosto">Prima la matita. Progettiamo, automatizziamo e costruiamo strumenti digitali e negozi online per le aziende.</h1>
+      <div class="bosco-campo" aria-hidden="true">
+        <div class="ramo" hidden></div>
+        <div class="bosco-castoro"><Castoro /></div>
+      </div>
+      <div class="terra">
+        <p class="slogan">Progettiamo, automatizziamo e costruiamo strumenti digitali e negozi online per le aziende.</p>
+        <div class="terra-fare">
+          <p class="nota">Tocca una lettera, ci pensa lui.</p>
+          <button class="tasto tasto--vuoto" type="button" data-abbatti>Rosicchia</button>
+          <button class="tasto" type="button" data-ripianta disabled>Ripianta tutto</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="pasto" aria-labelledby="pasto-t">
+      <div class="pasto-testo">
+        <h2 id="pasto-t">Con l’AI tutti possono costruire. Farlo bene è un altro mestiere.</h2>
+        <p>Questi sei pezzi sono usciti al primo colpo, come capita. Buttali in bocca al castoro, o toccali: li ridisegna lui.</p>
+        <p class="stato" role="status" data-stato data-conta="Rifatti {n} su 6." data-fine="Rifatti tutti e sei. Prendili pure e guardali da vicino.">Rifatti 0 su 6.</p>
+      </div>
+      <div class="pasto-campo">
+        <div class="pasto-castoro" aria-hidden="true"><Castoro /></div>
+
+        <div class="grezzo g-tasto" data-pezzo="tasto" data-colori="#7c3aed #ec4899 #a78bfa" role="button" tabindex="0" aria-label="Dai al castoro il pulsante generico"><span>✨ Inizia il tuo viaggio 🚀</span></div>
+        <div class="grezzo g-hero" data-pezzo="hero" data-colori="#4f46e5 #a855f7 #fff" role="button" tabindex="0" aria-label="Dai al castoro il riquadro generico"><small>⚡ Novità</small><b>Rivoluziona il tuo business</b><p>Soluzioni innovative per portare la tua azienda al livello successivo.</p></div>
+        <div class="grezzo g-dati" data-pezzo="dati" data-colori="#fff #8b5cf6 #e5e7eb" role="button" tabindex="0" aria-label="Dai al castoro il pannello di numeri generico"><small>Total Revenue</small><b>$45,231.89</b><em>+20.1% from last month</em><i></i></div>
+        <div class="grezzo g-chat" data-pezzo="chat" data-colori="#8b5cf6 #fff #c4b5fd" role="button" tabindex="0" aria-label="Dai al castoro la chat generica"><span>🤖</span><p>Ciao! 👋 Sono il tuo assistente virtuale. Come posso aiutarti oggi?</p></div>
+        <div class="grezzo g-popup" data-pezzo="popup" data-colori="#f43f5e #fff #7c3aed" role="button" tabindex="0" aria-label="Dai al castoro il popup generico"><b>🎁 ASPETTA!</b><p>Non perdere il 10%! Iscriviti subito</p><u>ISCRIVITI</u></div>
+        <div class="grezzo g-errore" data-pezzo="errore" data-colori="#94a3b8 #fff #6366f1" role="button" tabindex="0" aria-label="Dai al castoro la pagina di errore generica"><b>404</b><p>Oops! Something went wrong</p></div>
+
+        <div class="rifatto" data-rifatto="tasto" hidden><div class="r-tasto">Ordina entro le 15, parte oggi</div></div>
+        <div class="rifatto" data-rifatto="hero" hidden><div class="r-hero"><svg><use href="#sedia"></use></svg><b>Una sedia per tutta la vita.</b><span>180 €</span></div></div>
+        <div class="rifatto" data-rifatto="dati" hidden><div class="r-dati"><b>4</b><span>pacchi da spedire oggi</span><ul><li class="ok">Bari, una lampada</li><li class="ok">Lecce, due sedie</li><li>Trento, un tavolo</li><li>Pisa, una sedia</li></ul></div></div>
+        <div class="rifatto" data-rifatto="chat" hidden><div class="r-chat"><p>Il 42 è finito, torna martedì. Te lo metto da parte?</p><span>Sì, grazie</span><span>Fammi vedere il 43</span></div></div>
+        <div class="rifatto" data-rifatto="popup" hidden><div class="r-misura"><p>Il tuo piede misura 26,5 cm</p><i></i><b>Prendi il 42</b></div></div>
+        <div class="rifatto" data-rifatto="errore" hidden><div class="r-errore"><Mark width={44} height={54} teeth /><b>Questa pagina l’ha mangiata lui.</b><span>Torna al negozio</span></div></div>
+      </div>
+    </section>
+
+    <section class="linea">
+      <svg class="morso" viewBox="0 0 1600 40" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path d="M0 41V14H118q2 22 23 22t23-20q3 20 24 20t24-22H560q2 24 26 24t26-23q3 22 26 22t25-23H1090q2 18 20 18t20-17q3 17 21 17t20-18H1430q2 22 24 22t23-20q3 20 24 20t24-22H1600V41z"></path></svg>
+      <div class="linea-vista">
+        <div class="linea-testi">
+          {verbs.map((v, i) => <div class:list={['verbo', { qui: i === 0 }]}><h2>{v.h}</h2><p>{v.p}</p></div>)}
+        </div>
+        <svg class="linea-mondo" viewBox={`0 0 ${WORLD} 660`} aria-hidden="true">
+          <g class="monta" data-a="0.12"><rect x={b} y="110" width="660" height={GROUND - 110} fill="#fff"></rect><rect x={b} y="110" width="660" height="62" fill="#16201c"></rect><g transform={`translate(${b + 34} 126)`}><path fill="#ff4f00" d="M0 11h11v14a4 4 0 0 1-4 4H4a4 4 0 0 1-4-4zM14 11h11v14a4 4 0 0 1-4 4h-3a4 4 0 0 1-4-4z"></path><path fill="#79e3ff" d="M8 0h8v8H8z"></path></g><text x={b + 440} y="148" fill="#eef1ec" font-size="17">Sedie</text><text x={b + 508} y="148" fill="#eef1ec" font-size="17">Tavoli</text><text x={b + 582} y="148" fill="#eef1ec" font-size="17">Borsa</text></g>
+          {[0, 1, 2].map(() => <path class="riga" fill="none"></path>)}
+          <g class="monta" data-a="0.45"><rect x={b + 34} y="214" width="300" height="214" fill="#79e3ff"></rect><use href="#sedia" x={b + 112} y="226" width="146" height="196" fill="#ff4f00"></use></g>
+          <g class="monta" data-a="0.66"><rect x={b + 345} y="206" width="295" height="146" fill="#fff"></rect><text class="tit" x={b + 372} y="258" font-size="37">Una sedia</text><text class="tit" x={b + 372} y="296" font-size="37">per la vita</text><text x={b + 372} y="338" font-size="19" fill="#4c5a54">Faggio, 180 €. Si ripara.</text></g>
+          <g class="monta" data-a="0.76"><rect x={b + 345} y="350" width="295" height="96" fill="#fff"></rect><rect x={b + 372} y="374" width="168" height="54" fill="#16201c" rx="27"></rect><text x={b + 402} y="407" fill="#fff" font-size="19" font-weight="700">Nella borsa</text></g>
+          <g class="monta" data-a="0.94">{[['#ff4f00', '#ffd9c7'], ['#16201c', '#d5dcd5'], ['#0c6c8c', '#c9f3ff']].map(([c, bg], i) => <g><rect x={b + [34, 236, 438][i]} y="470" width={i === 2 ? 178 : 176} height="60" fill={bg}></rect><use href="#sedia" x={b + [102, 304, 506][i]} y="473" width="42" height="55" fill={c}></use></g>)}</g>
+          <g class="monta" data-a="0.985"><rect x={b + 590} y="236" width="170" height="324" rx="22" fill="#16201c"></rect><rect x={b + 600} y="246" width="150" height="304" rx="14" fill="#ff4f00"></rect><text class="tit" x={b + 616} y="330" font-size="84">4</text><text x={b + 616} y="358" font-size="17" font-weight="700">da spedire</text>{[0, 1, 2, 3].map((i) => <g><rect x={b + 616} y={384 + i * 36} width="20" height="20" rx="5" fill={i < 2 ? '#16201c' : 'none'} stroke="#16201c" stroke-width="3"></rect><path d={`M${b + 650} ${394 + i * 36}h${[74, 58, 80, 50][i]}`} stroke="#16201c" stroke-width="7" stroke-linecap="round"></path></g>)}</g>
+          {[0, 1, 2, 3, 4, 5, 6].map((i) => <g class="pacco"><rect x="-27" y="-58" width="54" height="54" rx="7"></rect>{[
+            <path d="M-13 -44h26v26h-26zM-13 -34h26M0 -44v10"></path>,
+            <path d="M-15 -42h30v22h-30zM-15 -42l15 12 15-12"></path>,
+            <path d="M-11 -46h22v30l-5.500 -4 -5.500 4 -5.500 -4 -5.500 4zM-5 -38h10M-5 -31h10"></path>
+          ][i % 3]}</g>)}
+          <g class="linea-castoro"><svg x="-6" y="-122" width="307" height="125" viewBox="-40 0 900 350" overflow="visible"><Castoro pencil /></svg></g>
+        </svg>
+      </div>
+    </section>
+
+    <section class="kit" aria-labelledby="kit-t">
+      <svg class="morso" viewBox="0 0 1600 40" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path d="M0 41V14H318q2 22 23 22t23-20q3 20 24 20t24-22H800q2 24 26 24t26-23q3 22 26 22t25-23H1290q2 18 20 18t20-17q3 17 21 17t20-18H1600V41z"></path></svg>
+      <div class="kit-testa">
+        <h2 id="kit-t">Stacca solo i pezzi che ti servono.</h2>
+      </div>
+      <div class="stampo">
+        {parts.map((p, i) => (
+          <button class="pezzo" type="button" aria-pressed="false" data-nome={p.n}>
+            <span class="telaio" aria-hidden="true"><i class="targa">{i + 1}</i><svg class="pezzo-arte"><use href={`#p-${p.k}`}></use></svg></span>
+            <span class="pezzo-n">{p.n}</span>
+            <span class="pezzo-p">{p.p}</span>
+          </button>
+        ))}
+      </div>
+      <div class="kit-campo"></div>
+      <div class="kit-fine">
+        <p><b>La tua scatola:</b> <span role="status" data-scelti data-vuoto="ancora vuota.">ancora vuota.</span></p>
+        <a class="tasto tasto--arancio" href={site.email.href} data-mail data-oggetto="La mia scatola di pezzi" data-corpo="Ciao Beavers, mi servono:">Mandacela</a>
+      </div>
+    </section>
+
+    <section class="muso" aria-labelledby="muso-t">
+      <svg class="morso" viewBox="0 0 1600 40" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path d="M0 41V14H218q2 22 23 22t23-20q3 20 24 20t24-22H660q2 24 26 24t26-23q3 22 26 22t25-23H1190q2 18 20 18t20-17q3 17 21 17t20-18H1600V41z"></path></svg>
+      <h2 id="muso-t">Il primo passo è gratis.</h2>
+      <p>Mandaci l’indirizzo del negozio, o raccontaci cosa ti fa perdere tempo. Risponde uno di noi, entro un giorno lavorativo.</p>
+      <div class="muso-faccia">
+        <svg class="muso-testa" viewBox="0 0 1200 760" aria-hidden="true">
+          <circle cx="250" cy="170" r="92" fill="#16201c"></circle><circle cx="950" cy="170" r="92" fill="#16201c"></circle><circle cx="256" cy="176" r="44" fill="#33443c"></circle><circle cx="944" cy="176" r="44" fill="#33443c"></circle>
+          <path fill="#16201c" d="M600 30c240 0 400 130 440 330 24 120 60 250 160 400H0c100-150 136-280 160-400C200 160 360 30 600 30z"></path>
+          <g class="occhio"><circle cx="395" cy="250" r="56" fill="#eef1ec"></circle><circle class="pupilla" cx="395" cy="250" r="27" fill="#16201c"></circle></g>
+          <g class="occhio"><circle cx="805" cy="250" r="56" fill="#eef1ec"></circle><circle class="pupilla" cx="805" cy="250" r="27" fill="#16201c"></circle></g>
+          <path fill="#33443c" d="M600 330c-60 0-90 20-130 40-90 20-150 70-150 130 0 66 66 100 140 100 60 0 110-16 140-46 30 30 80 46 140 46 74 0 140-34 140-100 0-60-60-110-150-130-40-20-70-40-130-40z"></path>
+          <path stroke="#16201c" stroke-width="9" stroke-linecap="round" d="M390 470h.1M420 510h.1M370 520h.1M810 470h.1M780 510h.1M830 520h.1"></path>
+        </svg>
+        <button class="muso-naso" type="button" aria-label="Tocca il naso"></button>
+        <div class="denti">
+          <a class="dente" href={site.email.href}>Scrivici una mail</a>
+          <a class="dente" href={r.contact}>Usa il modulo</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="piede">
+    <a class="piede-mail" href={site.email.href}>{site.email.value}</a>
+    <nav aria-label="Altre pagine">{pageKeys.filter((k) => k !== 'home').map((k) => <a href={r[k]}>{t.pages[k]}</a>)}<a href={site.linkedin} rel="me noopener" target="_blank">LinkedIn</a><a href={privacyRoutes.it}>Privacy</a></nav>
+    <p>© {new Date().getFullYear()} {site.name}, Italia</p>
+  </footer>
+  <script>
+    import '../elements/matita/index';
+  </script>
+</body>
+</html>

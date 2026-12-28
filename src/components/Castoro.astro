@@ -1,0 +1,36 @@
+---
+/* The beaver from the LinkedIn cover, cut into parts so it can walk, gnaw and slap its tail. Faces left. */
+interface Props {
+  class?: string;
+  pencil?: boolean;
+}
+const { class: className, pencil = false } = Astro.props;
+---
+<svg class:list={['bv', className]} viewBox="0 0 860 350" aria-hidden="true">
+  <g class="bv-tail">
+    <path class="bv-ink" d="M560 275C620 240 680 237 725 237c65 0 123 24 123 56s-58 43-133 43c-55 0-105-8-165-24z"></path>
+    <path class="bv-mark" d="M674 266l36 55M710 256l-39 64M721 254l40 68M760 252l-41 71M768 254l34 56M807 264l-39 54"></path>
+  </g>
+  <g class="bv-far"><path class="bv-ink" d="M250 250l14 70-20 8c-17 5-15 20 2 20h64c14 0 20-8 22-20l12-80z"></path></g>
+  <g class="bv-hind"><path class="bv-ink" d="M430 300c-6 14-14 22-22 28-12 8-10 20 10 20h135c42 0 70-30 80-66z"></path></g>
+  <path class="bv-ink" d="M205 246C205 160 240 95 304 71c36-21 76-32 120-32 56 0 96 19 136 46 50 35 77 100 77 161 0 34-20 62-62 82H430c-24-14-72-23-118-23-40 0-80-24-107-59z"></path>
+  <path class="bv-mark bv-haunch" d="M511 200c-68 4-110 56-94 125"></path>
+  <g class="bv-front"><path class="bv-ink" d="M196 225c20 28 33 64 42 94l-20 7c-18 5-16 22 0 22h68c14 0 20-8 22-20l16-92z"></path></g>
+  <g class="bv-head">
+    {pencil && (
+      <g class="bv-pencil">
+        <path fill="#ff4f00" d="M99 172l24 20L6 331l-24-20z"></path>
+        <path fill="#d63f00" d="M115 185l8 7L6 331l-8-7z"></path>
+        <path fill="#f3c998" d="M-18 311l24 20-46 19z"></path>
+        <path fill="#16201c" d="M-30 337l7 6-17 7z"></path>
+      </g>
+    )}
+    <path class="bv-mouth" d="M60 188l170-6 10 40-60 14-104-14z"></path>
+    <path class="bv-tooth" d="M56 184h19v29a6 6 0 0 1-6 6h-7a6 6 0 0 1-6-6zM79 184h17v26a6 6 0 0 1-6 6h-5a6 6 0 0 1-6-6z"></path>
+    <path class="bv-ink bv-jaw" d="M52 188c8 25 23 39 43 43 20 11 50 19 80 19 35 0 70-6 92-20l-30-52z"></path>
+    <path class="bv-ink" d="M106 99c16-44 54-67 100-67 44 2 80 20 106 48l20 130c-30 32-72 40-112 40-12-22-18-42-32-52-40 4-104 4-145-6-3-10-4-22-4-34 0-33 31-55 67-59z"></path>
+    <circle class="bv-ink" cx="246" cy="43" r="23"></circle>
+    <g class="bv-eye"><circle cx="152" cy="118" r="11" fill="#eef1ec"></circle></g>
+    <ellipse class="bv-nose" cx="47" cy="145" rx="18" ry="14"></ellipse>
+  </g>
+</svg>
