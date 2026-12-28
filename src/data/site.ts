@@ -3,6 +3,8 @@ export const site = {
   legalName: 'The Beavers Company',
   domain: 'thebeavers.company',
   email: { value: 'ciao@thebeavers.company', href: 'mailto:ciao@thebeavers.company' },
+  /* the company page: footer, structured data (sameAs), agents.md and llms.txt */
+  linkedin: 'https://www.linkedin.com/company/the-beavers-company/',
   /* public profiles, linked in the footer and in agents.md: only people who agreed to appear */
   profiles: [
     { name: 'Andrea', linkedin: 'https://www.linkedin.com/in/andrea-cazzato-it/' }

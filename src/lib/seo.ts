@@ -18,6 +18,7 @@ export function structuredData({ lang, page, base, image }: { lang: Lang; page: 
     name: site.name,
     alternateName: site.legalName,
     url: absolute('/', base),
+    sameAs: [site.linkedin],
     logo: { '@type': 'ImageObject', url: absolute('/logo.png', base), width: 512, height: 512 },
     image,
     email: site.email.value,
